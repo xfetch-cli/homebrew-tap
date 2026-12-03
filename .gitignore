@@ -1,0 +1,9 @@
+.brew/
+*.bak
+*.tmp
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
